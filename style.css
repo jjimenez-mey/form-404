@@ -40,7 +40,8 @@ body{
 
 
 #logo1 {
-    height: 140px;
+    
+  height: 140px;
     width: auto;
     object-fit: contain;
 }
